@@ -42,6 +42,7 @@ frame = urwid.Frame(preset_list, header=header, footer=status)
 # ----------------- Main Loop -------------------------------------------------
 def handle_input(key):
     if key in ("q", "Q"):
+        presets.unload()
         raise urwid.ExitMainLoop()
 
 if __name__ == "__main__":

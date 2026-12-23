@@ -4,3 +4,6 @@ def load_preset(name: str) -> str:
 
 def get_names() -> list[str]:
     return ["clean", "fuzzy", "growl", "bite-growl", "Preset 4"]
+
+def unload() -> None:
+    return
