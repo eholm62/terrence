@@ -13,7 +13,7 @@ status = urwid.Text("", align="left")
 
 # ----------------- Preset List -----------------------------------------------
 def on_select(button: urwid.Button, name: str) -> None:
-    result: str = presets.load_preset(name)
+    result: str = presets.load(name)
     status.set_text(result)
 
 names: list[str] = presets.get_names()
@@ -42,7 +42,6 @@ frame = urwid.Frame(preset_list, header=header, footer=status)
 # ----------------- Main Loop -------------------------------------------------
 def handle_input(key):
     if key in ("q", "Q"):
-        presets.unload()
         raise urwid.ExitMainLoop()
 
 if __name__ == "__main__":

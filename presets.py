@@ -1,5 +1,5 @@
 # ----------------- Placeholders ---------------------------------------------------
-def load_preset(name: str) -> str:
+def load(name: str) -> str:
     return "Successfully Loaded " + name
 
 def get_names() -> list[str]:
