@@ -1,18 +1,10 @@
 import urwid
-from urwid.display.themes import monokai_dark
 
 import presets
 
 
 # ----------------- Styling ---------------------------------------------------
-PALETTE = monokai_dark.THEME.palette(
-    [
-        (None, "light gray", "black", "", "@text", "@background"),
-        ("I say", "light cyan", "black", "bold", "@cyan,bold", "@background"),
-        ("button", "black", "light gray", "", "@selection_text", "@selection"),
-        ("button focus", "black", "brown", "standout", "@background", "@orange"),
-    ]
-)
+PALETTE = [("focus", "standout", "")]
 
 
 # ----------------- Status  Label ---------------------------------------------
